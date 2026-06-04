@@ -1,0 +1,57 @@
+﻿.logout-page {
+  background:#eef0dc;
+  min-height:calc(100vh - 96px);
+  padding:7rem 5%;
+  display:grid;
+  place-items:center;
+}
+
+.logout-card {
+  background:#fff;
+  border-radius:28px;
+  max-width:520px;
+  width:100%;
+  padding:40px 36px;
+  box-shadow:0 24px 60px rgba(36,48,14,0.12);
+  text-align:center;
+}
+
+.logout-card strong {
+  display:block;
+  font-size:2.1rem;
+  color:#304110;
+  margin-bottom:16px;
+}
+
+.logout-card p {
+  line-height:1.9;
+  color:#5b5a48;
+  margin-bottom:28px;
+}
+
+.logout-button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:15px 32px;
+  border-radius:999px;
+  background:#d4b04c;
+  color:#192402;
+  font-weight:700;
+  transition:transform 0.3s, background 0.3s;
+}
+
+.logout-button:hover {
+  transform:translateY(-3px);
+  background:#e7c750;
+}
+
+@media(max-width:480px) {
+  .logout-card {
+    padding:32px;
+  }
+
+  .logout-card strong {
+    font-size:1.8rem;
+  }
+}

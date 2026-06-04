@@ -1,0 +1,92 @@
+:root {
+  color-scheme: dark light;
+  --bg: #f4f2e6;
+  --surface: #ffffff;
+  --surface-strong: #e9e6d4;
+  --text: #2c2c2c;
+  --muted: #5f5b49;
+  --border: rgba(76,84,34,0.18);
+  --brand: #d4b04c;
+  --brand-dark: #24300d;
+  --shadow: 0 18px 40px rgba(36,48,14,0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.layout-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.page-content {
+  flex: 1 1 auto;
+  width: 100%;
+}
+
+section {
+  opacity: 0;
+  transform: translateY(14px);
+  animation: fadeUp 0.72s ease both;
+}
+
+section:nth-of-type(1) {
+  animation-delay: 0.08s;
+}
+
+section:nth-of-type(2) {
+  animation-delay: 0.16s;
+}
+
+section:nth-of-type(3) {
+  animation-delay: 0.24s;
+}
+
+section:nth-of-type(4) {
+  animation-delay: 0.32s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.notfound-page {
+  min-height: calc(100vh - 96px);
+  display: grid;
+  place-items: center;
+  padding: 3rem 5%;
+}
+
+.notfound-card {
+  max-width: 560px;
+  text-align: center;
+  background: rgba(255,255,255,0.92);
+  border: 1px solid rgba(36,48,14,0.08);
+  padding: 3rem 2.5rem;
+  border-radius: 32px;
+  box-shadow: var(--shadow);
+}
+
+.notfound-card h1 {
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+  color: var(--brand-dark);
+}
+
+.notfound-card p {
+  line-height: 1.85;
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .notfound-card {
+    padding: 2.5rem 1.75rem;
+  }
+}

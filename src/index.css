@@ -1,0 +1,40 @@
+﻿* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,
+body,
+#root {
+  min-height:100%;
+}
+
+body {
+  font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  background:#f4f2e6;
+  color:#2c2c2c;
+  direction:rtl;
+}
+
+a {
+  text-decoration:none;
+  color:inherit;
+}
+
+img {
+  max-width:100%;
+  display:block;
+}
+
+button,
+input,
+textarea {
+  font:inherit;
+}
+
+button {
+  cursor:pointer;
+}
