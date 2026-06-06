@@ -8,6 +8,14 @@ import Contact from "./pages/Contact";
 import Login from "./pages/Login";
 import Logout from "./pages/Logout";
 import NotFound from "./pages/NotFound";
+import AdminLayout from "./admin/AdminLayout";
+import Dashboard from "./admin/Dashboard";
+import AdminProducts from "./admin/AdminProducts";
+import Orders from "./admin/Orders";
+import Customers from "./admin/Customers";
+import Analytics from "./admin/Analytics";
+import Messages from "./admin/Messages";
+import Settings from "./admin/Settings";
 
 function App() {
   return (
@@ -21,6 +29,15 @@ function App() {
         <Route path="login" element={<Login />} />
         <Route path="logout" element={<Logout />} />
         <Route path="*" element={<NotFound />} />
+      </Route>
+      <Route path="/admin" element={<AdminLayout />}>
+        <Route index element={<Dashboard />} />
+        <Route path="products" element={<AdminProducts />} />
+        <Route path="orders" element={<Orders />} />
+        <Route path="customers" element={<Customers />} />
+        <Route path="analytics" element={<Analytics />} />
+        <Route path="messages" element={<Messages />} />
+        <Route path="settings" element={<Settings />} />
       </Route>
     </Routes>
   );

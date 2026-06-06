@@ -12,12 +12,12 @@ function Login() {
             <input type="email" className="login-input" placeholder="example@gmail.com" />
           </label>
           <label>
-            پټ نوم
-            <input type="password" className="login-input" placeholder="پټ نوم" />
+            پسورډ
+            <input type="password" className="login-input" placeholder=" پسورډ" />
           </label>
           <div className="login-action">
             <button type="submit" className="login-button">ننوتل</button>
-            <span className="login-help">پته مو هیره شوې؟</span>
+            <span className="login-help">پسورډ مو هیره شوې؟</span>
           </div>
         </form>
       </div>
